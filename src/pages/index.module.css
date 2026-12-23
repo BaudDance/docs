@@ -18,6 +18,14 @@
 
 .buttons {
   display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.buttons > a {
+  display: inline-flex;
+  flex-basis: 12.5rem;
   align-items: center;
   justify-content: center;
 }

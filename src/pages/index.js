@@ -2,6 +2,7 @@ import React from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import IconExternalLink from '@theme/Icon/ExternalLink';
 import Layout from '@theme/Layout';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
 
@@ -20,6 +21,14 @@ function HomepageHeader() {
             className="button button--secondary button--lg"
             to="/docs/stm32/getting-started">
             🚀 开始
+          </Link>
+          <Link
+            className="button button--secondary button--lg"
+            href="https://botelvdong.com/"
+            target="_blank"
+            rel="noopener noreferrer">
+            访问全新官网
+            <IconExternalLink />
           </Link>
         </div>
       </div>
